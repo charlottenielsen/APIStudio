@@ -3,9 +3,11 @@ projects:
     description: v12 policy fundamentals
     tags: []
     lastUpdated: 1765135447619
+    id: rcPGH0Ma
   LBGDemo:
     description: >-
       Demonstration of the API Studio, including building multiple types of
       gateway and connecting to source control
     tags: []
     lastUpdated: 1765135349728
+    id: 31gmFblq
