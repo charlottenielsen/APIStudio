@@ -1,0 +1,13 @@
+kind: API
+apiVersion: api.ibm.com/v1
+metadata:
+  name: Personal_Demographics_Service_FHIR_API
+  version: v1.3.568-alpha
+  namespace: PersonalDemographicsService
+  tags: []
+  type: REST
+spec:
+  api-spec:
+    $path: ./personal_demographics_service_fhir_api-spec.json
+  policy-sequence:
+    - $ref: PersonalDemographicsService:PDS_policies:1.0

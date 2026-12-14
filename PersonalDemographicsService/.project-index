@@ -1,6 +1,38 @@
 {
   "nodes": [
     {
+      "id": "129b1f19-813f-465e-b864-c5721ec0e87f:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/.project-index",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1797255189331,
+      "schemaVersion": 1
+    },
+    {
+      "id": "29f51b5c-ce8e-4b90-b72d-b74447af5d6c:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/Personal_Demographics_Service_FHIR_API/api/personal_demographics_service_fhir_api-spec.json",
+      "docIndex": 0,
+      "assetType": "support",
+      "lastIndexed": 1797255189429,
+      "schemaVersion": 1
+    },
+    {
+      "id": "58be85a9-c2f4-41d9-83da-515a715a27e0:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/Personal_Demographics_Service_FHIR_API/policies/PDS_policies.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1797255192792,
+      "schemaVersion": 1,
+      "kind": "DataPowerAssembly",
+      "name": "PDS_policies",
+      "namespace": "PersonalDemographicsService",
+      "version": "1.0",
+      "contentHash": "0b78b8c68519822e"
+    },
+    {
       "id": "5e99fbf1-8b79-4f31-9dcb-c757811bd02f:0",
       "projectId": "2nmP2M5y",
       "filePath": "PersonalDemographicsService/Personal-Demographic-Service.json",
@@ -8,7 +40,46 @@
       "assetType": "support",
       "lastIndexed": 1797255094051,
       "schemaVersion": 1
+    },
+    {
+      "id": "7324a9f2-475d-4cc0-a342-05303d6287ac:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/Personal_Demographics_Service_FHIR_API/api/Personal_Demographics_Service_FHIR_API.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1797255195104,
+      "schemaVersion": 1,
+      "kind": "API",
+      "name": "Personal_Demographics_Service_FHIR_API",
+      "namespace": "PersonalDemographicsService",
+      "version": "v1.3.568-alpha",
+      "contentHash": "7e4e77e266b47c01"
     }
   ],
-  "edges": []
+  "edges": [
+    {
+      "id": "2ad80068-a871-4007-80eb-ca7dd2dbd299",
+      "projectId": "2nmP2M5y",
+      "sourceNodeId": "7324a9f2-475d-4cc0-a342-05303d6287ac:0",
+      "targetNodeId": "29f51b5c-ce8e-4b90-b72d-b74447af5d6c:0",
+      "targetRefType": "same-project",
+      "targetRefString": "./personal_demographics_service_fhir_api-spec.json",
+      "targetRefKind": "support",
+      "isValid": true,
+      "createdAt": 1797255190833,
+      "lastValidated": 1797255190833
+    },
+    {
+      "id": "85db5b84-c7df-431f-a412-46c0d55023b5",
+      "projectId": "2nmP2M5y",
+      "sourceNodeId": "7324a9f2-475d-4cc0-a342-05303d6287ac:0",
+      "targetNodeId": "58be85a9-c2f4-41d9-83da-515a715a27e0:0",
+      "targetRefType": "same-project",
+      "targetRefString": "PersonalDemographicsService:PDS_policies:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1797255195106,
+      "lastValidated": 1797255195106
+    }
+  ]
 }
