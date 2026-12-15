@@ -54,6 +54,62 @@
       "namespace": "PersonalDemographicsService",
       "version": "v1.3.568-alpha",
       "contentHash": "7e4e77e266b47c01"
+    },
+    {
+      "id": "81386717-f004-42be-b899-95b56995cd6a:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/PDS_product/plans/PDS_restricted_plan.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1797329123468,
+      "schemaVersion": 1,
+      "kind": "Plan",
+      "name": "PDS_restricted_plan",
+      "namespace": "PersonalDemographicsService",
+      "version": "1.0",
+      "contentHash": "8818f2e41421b16c"
+    },
+    {
+      "id": "9c28479f-6e5a-453d-a562-e5fd2a87bba5:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/other-files/Quota-c8urx0.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1797329046870,
+      "schemaVersion": 1,
+      "kind": "Quota",
+      "name": "Quota-c8urx0",
+      "namespace": "PersonalDemographicsService",
+      "version": "1.0",
+      "contentHash": "2752a6a266bb2f90"
+    },
+    {
+      "id": "b408fc2a-d9ea-40c8-86a9-d62fe80dabce:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/other-files/Quota-9b0rcy.yml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1797329119387,
+      "schemaVersion": 1,
+      "kind": "Quota",
+      "name": "Quota-9b0rcy",
+      "namespace": "PersonalDemographicsService",
+      "version": "1.0",
+      "contentHash": "f379efeecc8b7f9e"
+    },
+    {
+      "id": "c86db082-767d-4ead-9df9-74e02b99da06:0",
+      "projectId": "2nmP2M5y",
+      "filePath": "PersonalDemographicsService/PDS_product/PDS_product.yaml",
+      "docIndex": 0,
+      "assetType": "resource",
+      "lastIndexed": 1797328981077,
+      "schemaVersion": 1,
+      "kind": "Product",
+      "name": "PDS_product",
+      "namespace": "PersonalDemographicsService",
+      "version": "1.0",
+      "contentHash": "44284a8c5a902bd5"
     }
   ],
   "edges": [
@@ -70,6 +126,30 @@
       "lastValidated": 1797255190833
     },
     {
+      "id": "412c0dca-18e5-4f3b-969a-b657c6501efc",
+      "projectId": "2nmP2M5y",
+      "sourceNodeId": "c86db082-767d-4ead-9df9-74e02b99da06:0",
+      "targetNodeId": "7324a9f2-475d-4cc0-a342-05303d6287ac:0",
+      "targetRefType": "same-project",
+      "targetRefString": "PersonalDemographicsService:Personal_Demographics_Service_FHIR_API:v1.3.568-alpha",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1797328952090,
+      "lastValidated": 1797328952090
+    },
+    {
+      "id": "4c318caf-117d-4af6-b52e-fdf6f220482c",
+      "projectId": "2nmP2M5y",
+      "sourceNodeId": "81386717-f004-42be-b899-95b56995cd6a:0",
+      "targetNodeId": "7324a9f2-475d-4cc0-a342-05303d6287ac:0",
+      "targetRefType": "same-project",
+      "targetRefString": "PersonalDemographicsService:Personal_Demographics_Service_FHIR_API:v1.3.568-alpha",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1797329006278,
+      "lastValidated": 1797329006278
+    },
+    {
       "id": "85db5b84-c7df-431f-a412-46c0d55023b5",
       "projectId": "2nmP2M5y",
       "sourceNodeId": "7324a9f2-475d-4cc0-a342-05303d6287ac:0",
@@ -80,6 +160,30 @@
       "isValid": true,
       "createdAt": 1797255195106,
       "lastValidated": 1797255195106
+    },
+    {
+      "id": "98023cb0-302d-4dca-a054-2ea257f808e8",
+      "projectId": "2nmP2M5y",
+      "sourceNodeId": "c86db082-767d-4ead-9df9-74e02b99da06:0",
+      "targetNodeId": "81386717-f004-42be-b899-95b56995cd6a:0",
+      "targetRefType": "same-project",
+      "targetRefString": "PersonalDemographicsService:PDS_restricted_plan:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1797328981079,
+      "lastValidated": 1797329123481
+    },
+    {
+      "id": "a5fce909-7919-4fbf-9a4e-5dcaa60f6633",
+      "projectId": "2nmP2M5y",
+      "sourceNodeId": "81386717-f004-42be-b899-95b56995cd6a:0",
+      "targetNodeId": "b408fc2a-d9ea-40c8-86a9-d62fe80dabce:0",
+      "targetRefType": "same-project",
+      "targetRefString": "PersonalDemographicsService:Quota-9b0rcy:1.0",
+      "targetRefKind": "resource",
+      "isValid": true,
+      "createdAt": 1797329123479,
+      "lastValidated": 1797329123479
     }
   ]
 }
