@@ -21,3 +21,8 @@ projects:
     description: Project containing PDS APIs
     tags: []
     lastUpdated: 1797328289274
+  PersonalDemographicsService2:
+    id: XH4s796t
+    description: Project containing PDS API from NHS portal
+    tags: []
+    lastUpdated: 1797351871168
